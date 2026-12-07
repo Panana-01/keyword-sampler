@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+
+keywords.json
+research.db
+research.db-*
+research.xlsx
+collection.log
