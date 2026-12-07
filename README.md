@@ -1,12 +1,18 @@
-# keyword-sampler
+# Keyword Sampler | 社交媒体数据采集 · Social Media Data Collection
+
+[中文](#中文) · [English](#english)
 
 ## 中文
 
 ### 项目介绍
 
-keyword-sampler 用于帮助进行用户研究（user research），收集用户数据。
+按关键词抽样采集小红书笔记、抖音作品等社交媒体帖子、评论和楼中楼回复，用于用户研究。AI Agent 通过 Ego Lite 浏览器读取页面，Python 脚本负责抽样、去重、保存到 SQLite 并导出 Excel。
 
 它按关键词做小规模抽样，保存帖子正文、评论和楼中楼回复，写入 SQLite（数据库），并导出 Excel。样本只代表本次搜索结果里抽到的内容，不能直接代表该平台的全部用户。
+
+### 示例：健身 App 用户需求研究
+
+要了解用户为什么放弃健身打卡，可以把「健身打卡」和「训练计划」写入关键词文件，在小红书或抖音分别搜索。每个关键词从前 20 篇合格帖子中随机抽取最多 5 篇。导出后，可在 Excel 中对照原帖、评论和回复，标记用户提到的困难。
 
 ### 项目流程
 
@@ -68,9 +74,13 @@ python scripts/qc.py
 
 ### Overview
 
-keyword-sampler supports user research by collecting user data.
+Keyword Sampler is a social media data collection workflow for user research. Sample posts, comments, and threaded replies by keyword on Xiaohongshu (RedNote), Douyin, and other platforms. An AI agent reads pages in Ego Lite, and Python scripts sample, deduplicate, store the data in SQLite, and export it to Excel.
 
 It draws a small keyword sample, stores post text, comments, and replies in SQLite, and exports an Excel workbook. A sample describes only the posts drawn from that search. It does not represent every user of the platform.
+
+### Example: Fitness app user research
+
+To study why people stop logging workouts, add 健身打卡 (workout check-ins) and 训练计划 (training plans) to your keyword file. Search Xiaohongshu or Douyin for each term and randomly sample up to 5 of the first 20 eligible posts. In Excel, read each post alongside its comments and replies to identify the difficulties users describe.
 
 ### Workflow
 
